@@ -1,71 +1,70 @@
-\<h1 align="center">Hi 👋, I'm Nagaraju Yaswanth\</h1>
+# 👋 Hi, I'm Nagaraju Yaswanth
 
-\<h3 align="center">🐍 Python Full Stack Developer | Building Modern Web Applications\</h3>
+### 🐍 Python Full Stack Developer | Building Modern Web Applications
 
-\<p align="center">   Passionate about Python development, backend engineering, and creating responsive web applications. \</p>
+Passionate about Python development, backend engineering, and building responsive web applications.
 
 ---
 
-### 👨‍💻 About Me
+## 👨‍💻 About Me
 
 - 🐍 Aspiring Python Full Stack Developer
-- 💻 Interested in Backend & Frontend Development
-- 🌱 Currently improving my Python and web development skills
+- 💻 Interested in Frontend and Backend Development
+- 🌱 Currently strengthening my Python development skills
 - 🚀 Building practical projects to solve real-world problems
-- 🎯 Goal: Become a professional Software Developer
+- 🎯 Working towards becoming a professional Software Developer
 
 ---
 
-### 🛠️ Technical Skills
+## 🛠️ Technical Skills
 
 **Programming Languages**
-
 - Python
 - JavaScript
 
 **Frontend Development**
-
 - HTML5
 - CSS3
 - JavaScript
 
 **Backend Development**
-
 - Python
 - Flask
 
 **Database**
-
 - SQLite
 
 **Tools**
-
 - Git
 - GitHub
 - VS Code
 
 ---
 
-### 🚀 Featured Projects
+## 🚀 Featured Projects
 
-- ❤️ HeartGuard – Heart Disease Risk Assessment
-- 🛒 DukaanSaathi – Frontend Development
-- 🔗 URL Shortener
-- 🤖 Verify AI
-
----
-
-### 📊 GitHub Statistics
-
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=nyaswanth012&show_icons=true&theme=tokyonight](https://github-readme-stats.vercel.app/api?username=nyaswanth012\&show_icons=true\&theme=tokyonight)" height="165"/>   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nyaswanth012&layout=compact&theme=tokyonight](https://github-readme-stats.vercel.app/api/top-langs/?username=nyaswanth012\&layout=compact\&theme=tokyonight)" height="165"/> \</p>
+| Project | Description |
+|---|---|
+| ❤️ HeartGuard | Heart Disease Risk Assessment |
+| 🛒 DukaanSaathi | Frontend Development |
+| 🔗 URL Shortener | URL Shortening Application |
+| 🤖 Verify AI | AI-Based Project |
 
 ---
 
-### 🤝 Connect With Me
+## 📊 GitHub Statistics
 
-- 📧 Email: [nyaswanth012@gmail.com](mailto\:nyaswanth012@gmail.com)
-- 💻 GitHub: [https://github.com/nyaswanth012](https://github.com/nyaswanth012)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=nyaswanth012&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=nyaswanth012&layout=compact&theme=tokyonight)
 
 ---
 
-\<h3 align="center">💡 Build • Learn • Innovate\</h3>
+## 🤝 Connect With Me
+
+- 📧 Email: nyaswanth012@gmail.com
+- 💻 GitHub: [nyaswanth012](https://github.com/nyaswanth012)
+
+---
+
+### 💡 Build • Learn • Innovate
