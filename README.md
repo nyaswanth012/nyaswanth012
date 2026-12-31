@@ -114,28 +114,21 @@ A smart shop management application.
 <!-- ================= GITHUB STATISTICS ================= -->
 
 ## GitHub Statistics
+<!-- GITHUB STATISTICS -->
+
+## GitHub Statistics
 
 <div align="center">
 
-<!-- GitHub Stats -->
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nyaswanth012&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-
-<!-- Top Languages -->
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyaswanth012&layout=compact&theme=tokyonight&hide_border=true" />
-
-<br/><br/>
-
 <!-- Contribution Streak -->
 
-<img width="70%" src="https://streak-stats.demolab.com/?user=nyaswanth012&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=nyaswanth012&theme=tokyonight&hide_border=true" width="75%" alt="GitHub Contribution Streak"/>
 
 <br/><br/>
 
-<!-- Contribution Graph -->
+<!-- Contribution Activity -->
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nyaswanth012&theme=tokyo-night&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nyaswanth012&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution Activity"/>
 
 </div>
 
