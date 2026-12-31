@@ -114,9 +114,6 @@ A smart shop management application.
 <!-- ================= GITHUB STATISTICS ================= -->
 
 ## GitHub Statistics
-<!-- GITHUB STATISTICS -->
-
-## GitHub Statistics
 
 <div align="center">
 
