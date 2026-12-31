@@ -115,23 +115,33 @@ A smart shop management application.
 
 ## GitHub Statistics
 
+<!-- GITHUB STATISTICS -->
+
+## GitHub Statistics
+
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=nyaswanth012&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=22D3EE&text_color=F0F6FC" height="165"/>
+<!-- GitHub Stats -->
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyaswanth012&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=F0F6FC" height="165"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=nyaswanth012&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
+
+<!-- Top Languages -->
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nyaswanth012&layout=compact&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=nyaswanth012&theme=transparent&hide_border=true&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE&sideLabels=F0F6FC&dates=8B949E" width="75%"/>
+<!-- Contribution Streak -->
+
+<img width="70%" src="https://streak-stats.demolab.com/?user=nyaswanth012&theme=tokyonight&hide_border=true" />
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nyaswanth012&bg_color=0D1117&color=22D3EE&line=22D3EE&point=FFFFFF&hide_border=true" width="100%"/>
+<!-- Contribution Graph -->
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=nyaswanth012&theme=tokyo-night&hide_border=true" />
 
 </div>
-
-<br/>
 
 <!-- ================= CONNECT ================= -->
 
