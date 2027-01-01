@@ -151,4 +151,4 @@ A smart shop management application.
 
 **Code • Build • Innovate**
 
-</div>>>>>
+</div>
